@@ -45,17 +45,17 @@ main {
   --color-btn-active-border: rgb(28 18 11 / 18%);
   --color-btn-selected-bg: #f1decb;
   --color-btn-primary-text: #fff8f0;
-  --color-btn-primary-bg: #a8691a;
-  --color-btn-primary-border: rgb(168 105 26 / 20%);
+  --color-btn-primary-bg: #1c120b;
+  --color-btn-primary-border: rgb(28 18 11 / 15%);
   --color-btn-primary-shadow: 0 1px 0 rgb(28 18 11 / 10%);
   --color-btn-primary-inset-shadow: inset 0 1px 0 rgb(255 255 255 / 3%);
-  --color-btn-primary-hover-bg: #4a3020;
-  --color-btn-primary-hover-border: rgb(28 18 11 / 15%);
+  --color-btn-primary-hover-bg: #2e2119;
+  --color-btn-primary-hover-border: #2e2119;
   --color-btn-primary-selected-bg: #382c24;
   --color-btn-primary-selected-shadow: inset 0 1px 0 rgb(28 18 11 / 20%);
   --color-btn-primary-disabled-text: rgb(255 248 240 / 80%);
-  --color-btn-primary-disabled-bg: rgb(168 105 26 / 45%);
-  --color-btn-primary-disabled-border: rgb(168 105 26 / 20%);
+  --color-btn-primary-disabled-bg: rgb(28 18 11 / 45%);
+  --color-btn-primary-disabled-border: rgb(28 18 11 / 15%);
   --color-action-list-item-default-hover-bg: rgb(28 18 11 / 8%);
   --color-segmented-control-bg: #f1decb;
   --color-segmented-control-button-bg: #fff8f0;
@@ -65,8 +65,8 @@ main {
   --color-fg-subtle: #c4a57f;
   --color-canvas-default: #fff8f0;
   --color-canvas-overlay: #fff8f0;
-  --color-canvas-inset: #f6e6d5;
-  --color-canvas-subtle: #f1decb;
+  --color-canvas-inset: #f1decb;
+  --color-canvas-subtle: #f6e6d5;
   --color-border-default: rgb(28 18 11 / 18%);
   --color-border-muted: rgb(28 18 11 / 12%);
   --color-neutral-muted: rgb(28 18 11 / 8%);
@@ -100,6 +100,42 @@ main .gsc-loading-image {
   border-radius: unset;
 }
 
+.gsc-comment-box-tabs {
+  background-color: #382c24;
+  border-bottom-color: #382c24;
+}
+
+.gsc-comment-box-tabs .btn,
+.gsc-comment-box-tabs .BtnGroup-item .btn {
+  color: rgb(246 230 213 / 0.62);
+  background-color: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.gsc-comment-box-tabs .btn:hover,
+.gsc-comment-box-tabs .btn.selected,
+.gsc-comment-box-tabs .BtnGroup-item--selected,
+.gsc-comment-box-tabs .BtnGroup-item--selected .btn {
+  color: #f6e6d5;
+  background-color: rgb(246 230 213 / 0.12);
+}
+
+.gsc-comment-box-tabs .BtnGroup {
+  background-color: rgb(28 18 11 / 0.28);
+}
+
+.gsc-comment-box-tabs .gsc-toolbar-item {
+  color: rgb(246 230 213 / 0.62);
+}
+
+.gsc-comment-box-textarea,
+.gsc-comment-box-textarea-extras,
+.gsc-comment-box-preview {
+  background-color: #f1decb;
+  color: #1c120b;
+}
+
 @keyframes giscus-spin {
   to {
     transform: rotate(360deg);
@@ -122,8 +158,8 @@ main .gsc-loading-image {
   cursor: wait;
   padding-inline-start: 1.85rem;
   color: #fff8f0;
-  background-color: #4a3020;
-  border-color: #4a3020;
+  background-color: #2e2119;
+  border-color: #2e2119;
   opacity: 1;
 }
 
