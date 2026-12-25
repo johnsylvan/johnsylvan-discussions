@@ -1,5 +1,5 @@
 {
   "origins": ["https://johnsylvan.dev", "https://www.johnsylvan.dev"],
-  "originsRegex": ["http://localhost:[0-9]+"],
+  "originsRegex": ["http://localhost:[0-9]+", "http://127\\.0\\.0\\.1:[0-9]+"],
   "defaultCommentOrder": "oldest"
 }
